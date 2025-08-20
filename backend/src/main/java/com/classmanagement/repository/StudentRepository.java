@@ -1,0 +1,1 @@
+package com.classmanagement.repository; import com.classmanagement.model.Student; import org.springframework.data.jpa.repository.JpaRepository; public interface StudentRepository extends JpaRepository<Student, Long> {}

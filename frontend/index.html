@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class Management</title>
+    <link rel="stylesheet" href="https://unpkg.com/@picocss/pico@2/css/pico.min.css">
+    <style>
+      :root { --pico-border-radius: 14px; }
+      .card { padding: 1rem; border: 1px solid var(--pico-muted-border-color); border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+      .grid-3 { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      @media (max-width: 1100px){ .grid-3 { grid-template-columns: 1fr; } }
+      nav { position: sticky; top: 0; backdrop-filter: blur(8px); }
+    </style>
+  </head>
+  <body>
+    <nav class="container-fluid">
+      <ul>
+        <li><strong>Class Management</strong></li>
+      </ul>
+      <ul>
+        <li><a href="#" id="tab-students">Students</a></li>
+        <li><a href="#" id="tab-subjects">Subjects</a></li>
+        <li><a href="#" id="tab-teachers">Teachers</a></li>
+        <li><a href="#" id="tab-enrollments">Enrollments</a></li>
+      </ul>
+    </nav>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

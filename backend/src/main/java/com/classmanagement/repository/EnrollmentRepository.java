@@ -1,0 +1,1 @@
+package com.classmanagement.repository; import com.classmanagement.model.Enrollment; import org.springframework.data.jpa.repository.JpaRepository; public interface EnrollmentRepository extends JpaRepository<Enrollment, Long> {}
