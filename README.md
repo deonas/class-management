@@ -27,5 +27,4 @@ Frontend runs at `http://localhost:5173`
 
 ---
 
-## Build for GitHub
-This project is structured for VSCode. Push the entire `class-management-system` folder to GitHub.
+
